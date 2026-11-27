@@ -20,10 +20,6 @@ const rui = {
   workingOn: ["real-time comms (chat, softphone, video)", "design systems"],
   exploring: ["agentic engineering", "multi-agent pipelines", "WASM", "WebGPU"],
   writingAt: "https://ruijadom.com",
-  sideProjects: {
-    ramas: "Zed theme",
-    devSpace: "tiny space game",
-  },
   offScreen: ["running", "guitar"],
   openTo: "good conversations",
 } as const satisfies Engineer;
