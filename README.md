@@ -7,7 +7,6 @@ type Engineer = {
   workingOn: readonly string[];
   exploring: readonly string[];
   writingAt: `https://${string}`;
-  sideProjects: Record<string, string>;
   offScreen: readonly string[];
   openTo: string;
 };
